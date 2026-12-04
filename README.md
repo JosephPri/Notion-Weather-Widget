@@ -1,5 +1,5 @@
 # Notion Weather Widget
-Restyles [anthonytedja](https://github.com/anthonytedja/notion)'s original weather widget to seamlessly fit into notion callout blocks, in both light and dark mode.
+Restyles [anthonytedja](https://github.com/anthonytedja/notion)'s original weather widget to seamlessly fit into notion callout blocks and better match notion's font. Works in both light and dark mode!
 <p align="center">
   <a href="https://josephpri.github.io/Notion-Weather-Widget">
     <img src="dark.png" alt="First image" width="45%" />
@@ -17,6 +17,8 @@ Restyles [anthonytedja](https://github.com/anthonytedja/notion)'s original weath
 > ![Setup Demo](settings.png)
 
 ## Features
+- Matching styling for notion callout blocks
+- Matching styling for notion font
 - Supported for mobile/desktop app and webpage
 - Dynamically sets light/dark mode
 
