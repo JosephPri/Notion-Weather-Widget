@@ -17,7 +17,7 @@ Restyles [anthonytedja](https://github.com/anthonytedja/notion)'s original weath
 > ![Setup Demo](settings.png)
 
 ## Features
-- Supported for Mobile App and Desktop Page
+- Supported for mobile/desktop app and webpage
 - Dynamically sets light/dark mode
 
 ## Built With
